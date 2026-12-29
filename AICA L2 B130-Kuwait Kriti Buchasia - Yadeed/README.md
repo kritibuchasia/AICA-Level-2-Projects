@@ -9,7 +9,7 @@ A phone app demo that turns old clothes and books into points, vouchers and gift
 | Folder or file | What it holds |
 |---|---|
 | 01_Project_Summary.docx | Problem, solution, rules, use of AI, testing, limits |
-| 02_Prompts | The prompts used |
+| 02_Prompts | Master prompt, refinement prompts and method |
 | 03_Examples | Eleven screens with sample data |
 | 04_App | The app. Open `index.html`, or host this folder |
 | 05_Python_version | The earlier PyQt desktop version. `pip install PyQt6`, then `python yadeed.py` |
